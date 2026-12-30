@@ -18,6 +18,8 @@ STATUS: READY
 3. 未实跑前不得预填 PENDING-RUN 的 golden/trace_hash/checkpoint。
 
 ## MUST_READ
+- `STATUS.md`
+- `QUESTIONS.md`
 - `kernel/state.py`
 - `tests/golden/test_state_hash.py`
 - `DECISIONS/D001-state.v1.md` 的「决定」段
