@@ -7,15 +7,17 @@ BASE_COMMIT: 16690160dd10ff91a45562ae7c27565a5fededf8
 STATUS: READY
 
 ## GOAL
-本轮只做 M0 收口前的 P0/P1：
-1. 修 `kernel/state.py` 三条 P1：
-   - read() 返回拷贝，不得暴露活引用
-   - write() 两阶段：先全量校验，再统一写入
+本轮只做代码验收与测试缺口审查，不要重复重写已完成文件：
+1. 审核 `kernel/state.py`，确认三条 P1 已满足：
+   - `read()` 返回拷贝，不暴露活引用
+   - `write()` 两阶段：先全量校验，再统一写入
    - 未知 kind 必须白名单报错
-2. 拆分 tick106 fixture：
-   - StateStore 原子性测试
-   - executor 级反馈边独立贡献测试
-3. 未实跑前不得预填 PENDING-RUN 的 golden/trace_hash/checkpoint。
+2. 审核 `tests/golden/test_state_hash.py`：
+   - 确认 StateStore 原子性测试覆盖“非法 refractory 写入不得部分写入”
+   - 确认 3 节点 17 字节空态锚点哈希正确
+3. 列出还缺哪些 executor 级反馈边独立贡献测试、hysteresis 翻转清零测试；
+   本轮不要求实现完整 `kernel/executor.py`，如需实现必须等待后续任务单。
+4. 未实跑前不得预填 PENDING-RUN 的 golden/trace_hash/checkpoint。
 
 ## MUST_READ
 - `STATUS.md`
