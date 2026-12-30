@@ -4,7 +4,7 @@ SPEC_VERSION: M0
 HANDOFF_REV: H0001
 CURRENT_TASK: T0001.v1
 CURRENT_DECISION: D001.v1
-LAST_COMMIT: 待回填
+LAST_COMMIT: 16690160dd10ff91a45562ae7c27565a5fededf8
 
 当前阶段：M0 收口前 P0/P1 清理
 
@@ -15,7 +15,7 @@ LAST_COMMIT: 待回填
 - kernel/errors.py
 - kernel/num_fixed.py
 - kernel/trace_fmt.py
-- kernel/state.py（待修 P1）
+- kernel/state.py（已上传修复版，待回归验证）
 - tests/golden/test_fixed_point.py
 - test_hash_vectors.py
 - test_state_hash.py
