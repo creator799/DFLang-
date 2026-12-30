@@ -20,7 +20,7 @@ STATUS: READY
 ## MUST_READ
 - `kernel/state.py`
 - `tests/golden/test_state_hash.py`
-- `handoff/DECISIONS/D001-state.v1.md` 的「决定」段
+- `DECISIONS/D001-state.v1.md` 的「决定」段
 
 ## FORBIDDEN
 - 不得自行裁决 state_hash 域前缀/图绑定
